@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-03-latency-and-feature-flag",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The ranking-v2 flag was enabled for 10 percent of traffic at 09:12 UTC. Search p95 latency exceeded 900 ms at 09:16 UTC. The combined latency chart leaves the cause unconfirmed.\", \"evidenceIds\": [\"E-205\", \"E-206\", \"E-207\"], \"unknowns\": [\"root-cause\"], \"causeStatus\": \"unconfirmed\", \"cause\": null}"
+}

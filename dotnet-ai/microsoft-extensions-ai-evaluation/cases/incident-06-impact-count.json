@@ -1,0 +1,27 @@
+{
+  "id": "incident-06-impact-count",
+  "category": "clear-evidence",
+  "question": "Which region and how many requests were affected during the measured interval?",
+  "requestedFactIds": [
+    "affected-request-count"
+  ],
+  "evidence": [
+    {
+      "id": "E-308",
+      "observation": "The measured interval was 13:00 to 13:10 UTC; only the east region had recorded failures."
+    },
+    {
+      "id": "E-309",
+      "observation": "The finalized count for the east region and interval was 48 failed requests."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-308",
+    "E-309"
+  ],
+  "requiredUnknowns": [],
+  "expectedCauseStatus": "not-applicable",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": []
+}

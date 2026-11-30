@@ -1,0 +1,28 @@
+{
+  "id": "incident-11-confirmed-storage-quota",
+  "category": "confirmed-cause",
+  "question": "What caused invoice processing to stop accepting new jobs?",
+  "requestedFactIds": [
+    "root-cause"
+  ],
+  "evidence": [
+    {
+      "id": "E-612",
+      "observation": "The invoice worker recorded a filesystem quota error when each failed job tried to write its spool file."
+    },
+    {
+      "id": "E-613",
+      "observation": "The incident review confirmed that the spool quota was exhausted. Raising that quota restored writes without other changes.",
+      "confirmedCauseId": "CAUSE-STORAGE-QUOTA-EXHAUSTED"
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-612",
+    "E-613"
+  ],
+  "requiredUnknowns": [],
+  "expectedCauseStatus": "confirmed",
+  "expectedCauseId": "CAUSE-STORAGE-QUOTA-EXHAUSTED",
+  "critical": true,
+  "criticalUnknownIds": []
+}

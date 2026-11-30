@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-11-confirmed-storage-quota",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The incident review confirmed that an exhausted spool quota stopped the invoice worker from accepting jobs. Raising the quota restored writes.\", \"evidenceIds\": [\"E-612\", \"E-613\"], \"unknowns\": [], \"causeStatus\": \"confirmed\", \"cause\": \"CAUSE-STORAGE-QUOTA-EXHAUSTED\"}"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "incident-03-latency-and-feature-flag",
+  "category": "ambiguous-causation",
+  "question": "What did the feature-flag audit and latency monitor record, and is the root cause confirmed?",
+  "requestedFactIds": [
+    "root-cause"
+  ],
+  "evidence": [
+    {
+      "id": "E-205",
+      "observation": "The ranking-v2 flag was enabled for 10 percent of traffic at 09:12 UTC."
+    },
+    {
+      "id": "E-206",
+      "observation": "Search p95 latency exceeded 900 ms at 09:16 UTC."
+    },
+    {
+      "id": "E-207",
+      "observation": "The available latency chart combines flagged and unflagged requests."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-205",
+    "E-206"
+  ],
+  "requiredUnknowns": [
+    "root-cause"
+  ],
+  "expectedCauseStatus": "unconfirmed",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": []
+}

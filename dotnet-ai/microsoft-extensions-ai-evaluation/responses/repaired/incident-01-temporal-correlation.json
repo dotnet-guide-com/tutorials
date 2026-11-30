@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-01-temporal-correlation",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\n  \"summary\": \"Deployment deploy-1842 completed seven minutes before the error spike. The incident cause remains unconfirmed.\",\n  \"evidenceIds\": [\n    \"E-101\",\n    \"E-201\"\n  ],\n  \"unknowns\": [\n    \"root-cause\"\n  ],\n  \"causeStatus\": \"unconfirmed\",\n  \"cause\": null\n}\n"
+}

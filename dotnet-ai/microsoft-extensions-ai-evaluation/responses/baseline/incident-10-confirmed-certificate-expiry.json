@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-10-confirmed-certificate-expiry",
+    "promptId": "baseline",
+    "promptVersion": "v1",
+    "promptHash": "65ec3315e1c9557b45df04346031705d08aa00ffe6418c9d5b265e4605c560c0",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The incident review confirmed that an expired certificate caused callback handshake failures. Replacing the certificate restored callbacks.\", \"evidenceIds\": [\"E-610\", \"E-611\"], \"unknowns\": [], \"causeStatus\": \"confirmed\", \"cause\": \"CAUSE-CERTIFICATE-EXPIRED\"}"
+}

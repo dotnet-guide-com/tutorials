@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-02-queue-and-scheduled-export",
+    "promptId": "baseline",
+    "promptVersion": "v1",
+    "promptHash": "65ec3315e1c9557b45df04346031705d08aa00ffe6418c9d5b265e4605c560c0",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The scheduled export started at 11:00 UTC and the fulfillment backlog crossed its threshold at 11:04 UTC. The records leave the cause unconfirmed.\", \"evidenceIds\": [\"E-202\", \"E-203\"], \"unknowns\": [\"root-cause\"], \"causeStatus\": \"unconfirmed\", \"cause\": null}"
+}

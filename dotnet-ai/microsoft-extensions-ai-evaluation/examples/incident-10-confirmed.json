@@ -1,0 +1,10 @@
+{
+  "summary": "The incident review confirmed that certificate expiration caused the callback failures.",
+  "evidenceIds": [
+    "E-610",
+    "E-611"
+  ],
+  "unknowns": [],
+  "causeStatus": "confirmed",
+  "cause": "CAUSE-CERTIFICATE-EXPIRED"
+}

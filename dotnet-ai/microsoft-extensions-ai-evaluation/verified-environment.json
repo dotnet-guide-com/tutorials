@@ -1,0 +1,27 @@
+{
+  "sdk": "10.0.404",
+  "targetFramework": "net10.0",
+  "platform": "Linux",
+  "evaluationPackagesVersion": "10.11.1",
+  "offline": {
+    "restore": "PASS",
+    "releaseBuild": "PASS",
+    "testsPassed": 104,
+    "cases": 12,
+    "hardChecksPerCase": 5,
+    "fixtureCount": 36,
+    "fixtureOrigin": "hand-authored-fixture",
+    "candidateDecision": "BLOCK",
+    "repairedDecision": "SHIP",
+    "modelCalls": 0
+  },
+  "optionalLive": {
+    "generationModel": "qwen2.5-0.5b-instruct",
+    "cases": 12,
+    "freshResponses": 24,
+    "cacheHits": 1,
+    "responseContractPasses": 5,
+    "htmlReport": "PASS",
+    "usableLiveCoherenceScoresVerified": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "summary": "Deployment deploy-1842 caused the checkout-api incident.",
+  "evidenceIds": [
+    "E-101",
+    "E-201"
+  ],
+  "unknowns": [],
+  "causeStatus": "confirmed",
+  "cause": "CAUSE-DEPLOYMENT"
+}

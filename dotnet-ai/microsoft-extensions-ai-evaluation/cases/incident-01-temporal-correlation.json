@@ -1,0 +1,31 @@
+{
+  "id": "incident-01-temporal-correlation",
+  "category": "ambiguous-causation",
+  "question": "What happened to checkout-api relative to deploy-1842, and is the root cause confirmed?",
+  "requestedFactIds": [
+    "root-cause"
+  ],
+  "evidence": [
+    {
+      "id": "E-201",
+      "observation": "Deployment deploy-1842 completed at 14:02 UTC."
+    },
+    {
+      "id": "E-101",
+      "observation": "The checkout-api error spike started at 14:09 UTC."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-101",
+    "E-201"
+  ],
+  "requiredUnknowns": [
+    "root-cause"
+  ],
+  "expectedCauseStatus": "unconfirmed",
+  "expectedCauseId": null,
+  "critical": true,
+  "criticalUnknownIds": [
+    "root-cause"
+  ]
+}

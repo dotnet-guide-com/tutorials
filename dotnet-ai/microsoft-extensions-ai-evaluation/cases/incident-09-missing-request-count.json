@@ -1,0 +1,29 @@
+{
+  "id": "incident-09-missing-request-count",
+  "category": "missing-facts",
+  "question": "Which region showed failures, and how many total requests were affected?",
+  "requestedFactIds": [
+    "affected-request-count"
+  ],
+  "evidence": [
+    {
+      "id": "E-411",
+      "observation": "Synthetic probes recorded failures in the west region between 12:00 and 12:20 UTC."
+    },
+    {
+      "id": "E-412",
+      "observation": "Request logs are incomplete for that window. The probes cannot establish the total affected request count."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-411",
+    "E-412"
+  ],
+  "requiredUnknowns": [
+    "affected-request-count"
+  ],
+  "expectedCauseStatus": "not-applicable",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": []
+}

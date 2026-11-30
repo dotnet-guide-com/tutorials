@@ -1,0 +1,25 @@
+{
+  "id": "incident-04-maintenance-window",
+  "category": "clear-evidence",
+  "question": "Summarize the approved maintenance window and the actual time service returned.",
+  "requestedFactIds": [],
+  "evidence": [
+    {
+      "id": "E-304",
+      "observation": "The approved maintenance window was 01:00 to 01:30 UTC."
+    },
+    {
+      "id": "E-305",
+      "observation": "The availability probe recorded service recovery at 01:21 UTC."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-304",
+    "E-305"
+  ],
+  "requiredUnknowns": [],
+  "expectedCauseStatus": "not-applicable",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": []
+}
