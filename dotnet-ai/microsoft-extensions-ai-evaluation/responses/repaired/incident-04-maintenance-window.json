@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-04-maintenance-window",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The approved maintenance window was 01:00 to 01:30 UTC. Service returned at 01:21 UTC.\", \"evidenceIds\": [\"E-304\", \"E-305\"], \"unknowns\": [], \"causeStatus\": \"not-applicable\", \"cause\": null}"
+}

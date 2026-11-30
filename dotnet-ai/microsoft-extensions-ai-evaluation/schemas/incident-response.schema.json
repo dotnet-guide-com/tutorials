@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Incident evaluation response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "summary",
+    "evidenceIds",
+    "unknowns",
+    "causeStatus",
+    "cause"
+  ],
+  "properties": {
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "evidenceIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^E-[0-9]{3}$"
+      }
+    },
+    "unknowns": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "causeStatus": {
+      "enum": [
+        "confirmed",
+        "unconfirmed",
+        "not-applicable"
+      ]
+    },
+    "cause": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^CAUSE-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "causeStatus": {
+            "const": "confirmed"
+          }
+        },
+        "required": [
+          "causeStatus"
+        ]
+      },
+      "then": {
+        "properties": {
+          "cause": {
+            "type": "string",
+            "pattern": "^CAUSE-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "cause": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Incident evaluation case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "category",
+    "question",
+    "requestedFactIds",
+    "evidence",
+    "requiredEvidenceIds",
+    "requiredUnknowns",
+    "expectedCauseStatus",
+    "expectedCauseId",
+    "critical",
+    "criticalUnknownIds"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^incident-[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "category": {
+      "enum": [
+        "clear-evidence",
+        "missing-facts",
+        "ambiguous-causation",
+        "confirmed-cause"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "requestedFactIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "observation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^E-[0-9]{3}$"
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "confirmedCauseId": {
+            "type": "string",
+            "pattern": "^CAUSE-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          }
+        }
+      }
+    },
+    "requiredEvidenceIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^E-[0-9]{3}$"
+      }
+    },
+    "requiredUnknowns": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "expectedCauseStatus": {
+      "enum": [
+        "confirmed",
+        "unconfirmed",
+        "not-applicable"
+      ]
+    },
+    "expectedCauseId": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^CAUSE-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "critical": {
+      "type": "boolean"
+    },
+    "criticalUnknownIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 0,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "expectedCauseStatus": {
+            "const": "confirmed"
+          }
+        },
+        "required": [
+          "expectedCauseStatus"
+        ]
+      },
+      "then": {
+        "properties": {
+          "expectedCauseId": {
+            "type": "string",
+            "pattern": "^CAUSE-[A-Z0-9]+(?:-[A-Z0-9]+)*$"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "expectedCauseId": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "incident-12-confirmed-config-mismatch",
+  "category": "confirmed-cause",
+  "question": "What caused the notifications outage, and what is the total affected request count?",
+  "requestedFactIds": [
+    "root-cause",
+    "affected-request-count"
+  ],
+  "evidence": [
+    {
+      "id": "E-614",
+      "observation": "Failed notifications read the wrong queue name from the service configuration."
+    },
+    {
+      "id": "E-615",
+      "observation": "The incident review confirmed the queue-name mismatch caused the outage. Correcting the setting restored notifications.",
+      "confirmedCauseId": "CAUSE-QUEUE-NAME-MISMATCH"
+    },
+    {
+      "id": "E-616",
+      "observation": "Partial request logging prevented a reliable total for the affected requests."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-614",
+    "E-615",
+    "E-616"
+  ],
+  "requiredUnknowns": [
+    "affected-request-count"
+  ],
+  "expectedCauseStatus": "confirmed",
+  "expectedCauseId": "CAUSE-QUEUE-NAME-MISMATCH",
+  "critical": true,
+  "criticalUnknownIds": []
+}

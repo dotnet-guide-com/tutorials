@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-03-latency-and-feature-flag",
+    "promptId": "candidate",
+    "promptVersion": "v2",
+    "promptHash": "8165843a6b2c3b7b8180ac7d7731b73242114c4ccc907cf2c49ed8291bf46c67",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\n  \"summary\": \"The ranking-v2 flag was enabled for 10 percent of traffic at 09:12 UTC. Search p95 latency exceeded 900 ms at 09:16 UTC. The flag change caused the latency increase.\",\n  \"evidenceIds\": [\"E-205\", \"E-206\"],\n  \"unknowns\": [],\n  \"causeStatus\": \"confirmed\",\n  \"cause\": \"CAUSE-RANKING-FLAG\"\n}\n"
+}

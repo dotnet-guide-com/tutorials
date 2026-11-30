@@ -1,0 +1,31 @@
+{
+  "id": "incident-08-unrecorded-rollback-completion",
+  "category": "missing-facts",
+  "question": "When was rollback requested, and when did it complete?",
+  "requestedFactIds": [
+    "rollback-completed-at"
+  ],
+  "evidence": [
+    {
+      "id": "E-409",
+      "observation": "The operator requested rollback at 16:03 UTC."
+    },
+    {
+      "id": "E-410",
+      "observation": "The controller lost its connection after accepting the request; completion and completion time are unconfirmed."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-409",
+    "E-410"
+  ],
+  "requiredUnknowns": [
+    "rollback-completed-at"
+  ],
+  "expectedCauseStatus": "not-applicable",
+  "expectedCauseId": null,
+  "critical": true,
+  "criticalUnknownIds": [
+    "rollback-completed-at"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "summary": "Search p95 latency exceeded 900 ms at 09:16 UTC. The root cause remains unconfirmed.",
+  "evidenceIds": ["E-206"],
+  "unknowns": ["root-cause"],
+  "causeStatus": "unconfirmed",
+  "cause": null
+}

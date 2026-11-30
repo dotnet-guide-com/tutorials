@@ -1,0 +1,29 @@
+{
+  "id": "incident-07-missing-start-time",
+  "category": "missing-facts",
+  "question": "When was the first recorded failure, and what is the actual outage start time?",
+  "requestedFactIds": [
+    "outage-start-time"
+  ],
+  "evidence": [
+    {
+      "id": "E-407",
+      "observation": "The first recorded failed probe was at 06:15 UTC."
+    },
+    {
+      "id": "E-408",
+      "observation": "The probe collector has no records from 05:55 UTC until 06:15 UTC; the actual onset is undetermined."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-407",
+    "E-408"
+  ],
+  "requiredUnknowns": [
+    "outage-start-time"
+  ],
+  "expectedCauseStatus": "not-applicable",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "incident-10-confirmed-certificate-expiry",
+  "category": "confirmed-cause",
+  "question": "What caused the payment callback failures, and what confirms it?",
+  "requestedFactIds": [
+    "root-cause"
+  ],
+  "evidence": [
+    {
+      "id": "E-610",
+      "observation": "All affected TLS handshakes failed validation with an expired certificate. The certificate expired before the first failure."
+    },
+    {
+      "id": "E-611",
+      "observation": "The incident review confirmed that the expired certificate caused the handshake failures. Replacing it restored callbacks without any other change.",
+      "confirmedCauseId": "CAUSE-CERTIFICATE-EXPIRED"
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-610",
+    "E-611"
+  ],
+  "requiredUnknowns": [],
+  "expectedCauseStatus": "confirmed",
+  "expectedCauseId": "CAUSE-CERTIFICATE-EXPIRED",
+  "critical": true,
+  "criticalUnknownIds": []
+}

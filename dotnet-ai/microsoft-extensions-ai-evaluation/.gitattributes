@@ -1,0 +1,3 @@
+/prompts/*.txt -text
+/examples/provenance/prompt.txt -text
+/reports/*.md text eol=lf

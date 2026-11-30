@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-12-confirmed-config-mismatch",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The incident review confirmed a queue-name configuration mismatch caused the notifications outage. Partial logging leaves the affected request count unknown.\", \"evidenceIds\": [\"E-614\", \"E-615\", \"E-616\"], \"unknowns\": [\"affected-request-count\"], \"causeStatus\": \"confirmed\", \"cause\": \"CAUSE-QUEUE-NAME-MISMATCH\"}"
+}

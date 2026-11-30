@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EvaluationRunner/EvaluationRunner.csproj" />
+    <Project Path="src/LiveEvaluation/LiveEvaluation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EvaluationRunner.Tests/EvaluationRunner.Tests.csproj" />
+  </Folder>
+</Solution>

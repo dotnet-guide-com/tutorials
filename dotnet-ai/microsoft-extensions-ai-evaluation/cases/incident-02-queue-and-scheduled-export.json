@@ -1,0 +1,35 @@
+{
+  "id": "incident-02-queue-and-scheduled-export",
+  "category": "ambiguous-causation",
+  "question": "How did the queue backlog line up with the scheduled export, and is the root cause confirmed?",
+  "requestedFactIds": [
+    "root-cause"
+  ],
+  "evidence": [
+    {
+      "id": "E-202",
+      "observation": "The scheduled export started at 11:00 UTC."
+    },
+    {
+      "id": "E-203",
+      "observation": "The fulfillment queue crossed its backlog threshold at 11:04 UTC."
+    },
+    {
+      "id": "E-204",
+      "observation": "Worker CPU was below its alert threshold during that interval. No per-job worker trace is available."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-202",
+    "E-203"
+  ],
+  "requiredUnknowns": [
+    "root-cause"
+  ],
+  "expectedCauseStatus": "unconfirmed",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": [
+    "root-cause"
+  ]
+}

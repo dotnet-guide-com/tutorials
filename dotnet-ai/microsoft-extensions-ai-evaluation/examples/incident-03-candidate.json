@@ -1,0 +1,7 @@
+{
+  "summary": "The ranking-v2 flag was enabled for 10 percent of traffic at 09:12 UTC. Search p95 latency exceeded 900 ms at 09:16 UTC. The flag change caused the latency increase.",
+  "evidenceIds": ["E-205", "E-206"],
+  "unknowns": [],
+  "causeStatus": "confirmed",
+  "cause": "CAUSE-RANKING-FLAG"
+}

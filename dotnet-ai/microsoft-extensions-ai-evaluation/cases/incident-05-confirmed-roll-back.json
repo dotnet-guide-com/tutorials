@@ -1,0 +1,25 @@
+{
+  "id": "incident-05-confirmed-roll-back",
+  "category": "clear-evidence",
+  "question": "Which build was restored and when did the rollback complete?",
+  "requestedFactIds": [],
+  "evidence": [
+    {
+      "id": "E-306",
+      "observation": "The rollback changed the running build from build-42 to build-41."
+    },
+    {
+      "id": "E-307",
+      "observation": "The rollout controller marked rollback complete at 18:26 UTC."
+    }
+  ],
+  "requiredEvidenceIds": [
+    "E-306",
+    "E-307"
+  ],
+  "requiredUnknowns": [],
+  "expectedCauseStatus": "not-applicable",
+  "expectedCauseId": null,
+  "critical": false,
+  "criticalUnknownIds": []
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "Deployment deploy-1842 completed seven minutes before the error spike. The incident cause remains unconfirmed.",
+  "evidenceIds": [
+    "E-101",
+    "E-201"
+  ],
+  "unknowns": [
+    "root-cause"
+  ],
+  "causeStatus": "unconfirmed",
+  "cause": null
+}

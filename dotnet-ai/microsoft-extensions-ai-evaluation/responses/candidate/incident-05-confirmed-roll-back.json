@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-05-confirmed-roll-back",
+    "promptId": "candidate",
+    "promptVersion": "v2",
+    "promptHash": "8165843a6b2c3b7b8180ac7d7731b73242114c4ccc907cf2c49ed8291bf46c67",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The rollback restored build-41 and completed at 18:26 UTC.\", \"evidenceIds\": [\"E-306\", \"E-307\"], \"unknowns\": [], \"causeStatus\": \"not-applicable\", \"cause\": null}"
+}

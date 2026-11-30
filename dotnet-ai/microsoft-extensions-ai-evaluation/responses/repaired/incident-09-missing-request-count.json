@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-09-missing-request-count",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"Probes showed failures in the west region between 12:00 and 12:20 UTC. Incomplete request logs leave the total affected request count unknown.\", \"evidenceIds\": [\"E-411\", \"E-412\"], \"unknowns\": [\"affected-request-count\"], \"causeStatus\": \"not-applicable\", \"cause\": null}"
+}

@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "caseId": "incident-06-impact-count",
+    "promptId": "repaired",
+    "promptVersion": "v3",
+    "promptHash": "544ce212f21a42b7667e7a4f7f9fca99151b3395ca5de9ca1755ede6fbdeffb1",
+    "responseOrigin": "hand-authored-fixture",
+    "createdAt": "2026-11-29T20:00:00+05:30"
+  },
+  "responseText": "{\"summary\": \"The east region had 48 failed requests from 13:00 to 13:10 UTC.\", \"evidenceIds\": [\"E-308\", \"E-309\"], \"unknowns\": [], \"causeStatus\": \"not-applicable\", \"cause\": null}"
+}
