@@ -6,6 +6,7 @@ candidate results for each incident and check. The release policy combines
 those results into a SHIP, REVIEW, or BLOCK decision. The evaluators consume response JSON
 and case evidence. They require neither a model endpoint nor an API key.
 
+- [Evaluate .NET AI Apps with Microsoft.Extensions.AI.Evaluation](https://www.dotnet-guide.com/tutorials/dotnet-ai/microsoft-extensions-ai-evaluation/)
 - [12-case incident evaluation dataset](docs/dataset.md)
 - [Baseline vs candidate scorecard](reports/candidate-scorecard.md)
 - [Baseline vs repaired scorecard](reports/repaired-scorecard.md)
