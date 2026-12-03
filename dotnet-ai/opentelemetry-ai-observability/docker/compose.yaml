@@ -1,0 +1,12 @@
+services:
+  jaeger:
+    image: cr.jaegertracing.io/jaegertracing/jaeger@sha256:3823829974ccfc2485d2e48b165579091f32295022ae80ca49704e2f4834116e
+    command: ["--config", "/dotnet-guide-jaeger.yaml"]
+    environment:
+      DG_JAEGER_QUERY_LISTEN: 0.0.0.0:16686
+      DG_JAEGER_OTLP_LISTEN: 0.0.0.0:4318
+    ports:
+      - "127.0.0.1:16686:16686"
+      - "127.0.0.1:4318:4318"
+    volumes:
+      - "./jaeger.yaml:/dotnet-guide-jaeger.yaml:ro"
