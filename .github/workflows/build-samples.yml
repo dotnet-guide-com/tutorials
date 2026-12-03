@@ -9,6 +9,7 @@ on:
       - "dotnet-ai/agent-framework-incident-triage/**"
       - "dotnet-ai/mcp-server-csharp-dotnet/**"
       - "dotnet-ai/microsoft-extensions-ai-evaluation/**"
+      - "dotnet-ai/opentelemetry-ai-observability/**"
       - "dotnet-aspire/orchestrate-distributed-system/**"
       - "software-architecture/architecture-testing-dotnet/**"
       - "distributed-systems/transactional-outbox-ef-core/**"
@@ -43,6 +44,7 @@ on:
       - "dotnet-ai/agent-framework-incident-triage/**"
       - "dotnet-ai/mcp-server-csharp-dotnet/**"
       - "dotnet-ai/microsoft-extensions-ai-evaluation/**"
+      - "dotnet-ai/opentelemetry-ai-observability/**"
       - "dotnet-aspire/orchestrate-distributed-system/**"
       - "software-architecture/architecture-testing-dotnet/**"
       - "distributed-systems/transactional-outbox-ef-core/**"
@@ -2139,3 +2141,26 @@ jobs:
           dotnet run --project src/EvaluationRunner --configuration Release --no-build --no-restore -- --repaired . "$RUNNER_TEMP/evaluation-repaired.md"
           diff -u reports/candidate-scorecard.md "$RUNNER_TEMP/evaluation-candidate.md"
           diff -u reports/repaired-scorecard.md "$RUNNER_TEMP/evaluation-repaired.md"
+
+  test-opentelemetry-ai-observability:
+    name: Test .NET AI OpenTelemetry sample
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+
+    defaults:
+      run:
+        working-directory: dotnet-ai/opentelemetry-ai-observability
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+
+      - name: Install verified .NET SDK
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "10.0.404"
+
+      - name: Verify offline traces, metrics, and payload exclusion
+        run: bash verify.sh --offline
